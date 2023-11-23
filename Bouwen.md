@@ -22,3 +22,48 @@ Als de JavaScript uitstaat wil ik graag dat de gegevens over de totaal opgehaald
 	</tr>
 </table>
 ```
+
+Om dit compleet te realiseren in Svelte heb ik een if statement gebruikt in het html gedeelte, bekijk de code hieronder:
+
+```Svelte
+
+{#if isEnabled}
+	<section id="container"></section>
+{:else}
+	<table >
+		<tr>
+			<th>{monthNames[0]}</th>
+			<td>{laatsteVierMaanden[0].debris_extracted}</td>
+		</tr>
+		<tr>
+			<th>{monthNames[1]}</th>
+			<td>{laatsteVierMaanden[1].debris_extracted}</td>
+		</tr>
+		<tr>
+			<th>{monthNames[2]}</th>
+			<td>{laatsteVierMaanden[2].debris_extracted}</td>
+		</tr>
+		<tr>
+			<th>{monthNames[3]}</th>
+			<td>{laatsteVierMaanden[3].debris_extracted}</td>
+		</tr>
+	</table>
+{/if}
+```
+
+Binnen de script tags heb ik een variabel gemaakt die isEnabled heet. Deze controleerd of de client side JavaScript aan staat. Ik ben aan het leren over hydration. Ik ben erachter dat er in de script tags in een svelte component zowel client als server side javascript staat. Alle JavaScript in de onMount functie is client side. Bekijk de volgende code:
+
+```JS
+<script>
+	import { onMount } from 'svelte';
+
+	// controle of JS aanstaat in de browser
+	let isEnabled = false;
+	
+
+	onMount(() => {
+
+		isEnabled = true;
+        });
+</script>
+```
