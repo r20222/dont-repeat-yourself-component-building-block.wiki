@@ -22,6 +22,10 @@ Als de JavaScript uitstaat wil ik graag dat de gegevens over de totaal opgehaald
 	</tr>
 </table>
 ```
+Deze tabel ziet er als volgt uit:
+
+![image](https://github.com/r20222/dont-repeat-yourself-component-building-block/assets/101579892/e0fe5bac-744a-43d9-bb71-253a8f1109ef)
+
 
 Om dit te realiseren in Svelte heb ik een if statement gebruikt in het html gedeelte, bekijk de code hieronder:
 
