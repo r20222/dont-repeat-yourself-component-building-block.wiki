@@ -23,7 +23,7 @@ Als de JavaScript uitstaat wil ik graag dat de gegevens over de totaal opgehaald
 </table>
 ```
 
-Om dit compleet te realiseren in Svelte heb ik een if statement gebruikt in het html gedeelte, bekijk de code hieronder:
+Om dit te realiseren in Svelte heb ik een if statement gebruikt in het html gedeelte, bekijk de code hieronder:
 
 ```Svelte
 
@@ -66,4 +66,14 @@ Binnen de script tags heb ik een variabel gemaakt die isEnabled heet. Deze contr
 		isEnabled = true;
         });
 </script>
+```
+
+
+## Highcharts
+
+Zoals in mijn schetsen te zien is ga ik proberen om een mooie highcharts grafiek te maken. Het lukte mij niet gelijk om met npm install highcharts en import highcharts de grafiek weer te geven. Uiteindelijk is het gelukt zonder dat te doen. Ik zet de volgende code `app.html`:
+
+```HTML
+	<script src="https://code.highcharts.com/highcharts.js"></script>
+        <script src="https://code.highcharts.com/highcharts-more.js"></script>
 ```
